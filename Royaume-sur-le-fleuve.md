@@ -1,6 +1,6 @@
 # Présentation générale
 
-Royaume dirigé par le [[Vicaire|#vicaire]].
+Royaume dirigé par le [[Vicaire|royaume-sur-le-fleuve#vicaire]].
 
 # Système politique
 
