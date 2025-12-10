@@ -1,1 +1,1 @@
-Le dirigeant du Mandat du Fleuve est le Vicaire.
+Le dirigeant du Mandat du Fleuve est le [[Vicaire|vicaire]].
