@@ -11,3 +11,10 @@ Le Vicaire est le dirigeant du Royaume sur le Fleuve.
 # Géographie
 
 ## Cités
+
+
+| Ville | Population|
+|---|:---:|
+| Casteldrac | 15000 |
+| Chélonée | 200000 |
+| Cassiterra | 150000 |
