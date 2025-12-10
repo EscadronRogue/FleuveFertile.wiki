@@ -1,1 +1,1 @@
-Le Vicaire est le dirigeant du Mandat.
+Le Vicaire est le dirigeant du Mandat sur le [[Royaume sur le Fleuve|royaume-sur-le-fleuve#vicaire]].
