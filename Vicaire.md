@@ -1,0 +1,1 @@
+Le Vicaire est le dirigeant du Mandat.
