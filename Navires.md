@@ -6,6 +6,10 @@
 
 ### Navires de commerce
 
+#### Navire rapide
+
+#### Navire cargo à grains
+
 ### Navires de pêche
 
 ### Navires palais
